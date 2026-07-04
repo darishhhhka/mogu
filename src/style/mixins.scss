@@ -1,0 +1,13 @@
+@mixin container {
+  max-width: var(--max-width-container);
+  margin: auto;
+  padding: 0 20px;
+}
+
+$mobile: 800px;
+
+@mixin mobile {
+  @media (max-width: $mobile) {
+    @content;
+  }
+}

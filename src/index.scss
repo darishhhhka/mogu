@@ -1,0 +1,21 @@
+@import "./style/variables.scss";
+@import "./style/mixins.scss";
+@import "./style/fonts.scss";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  border: none;
+  font-family: "Inter";
+}
+
+.container {
+  @include container;
+}
+
+code {
+  font-family:
+    source-code-pro, Menlo, Monaco, Consolas, "Courier New", monospace;
+}

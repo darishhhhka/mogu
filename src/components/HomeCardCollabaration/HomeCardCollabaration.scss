@@ -1,0 +1,27 @@
+.collabaration {
+  background-color: var(--color-blue);
+  border-radius: var(--border-radius-lg);
+  padding: 19px 24px;
+  &__title {
+    width: max-content;
+    background-color: var(--color-white);
+    border-radius: var(--border-radius-sm);
+    padding: 14px 16px;
+  }
+
+  &__content {
+    display: flex;
+  }
+
+  &__avatar {
+    position: relative;
+
+    &_left {
+      left: -20px;
+    }
+  }
+
+  &__mess {
+    position: absolute;
+  }
+}

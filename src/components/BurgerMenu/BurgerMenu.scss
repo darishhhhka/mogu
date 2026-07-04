@@ -1,0 +1,16 @@
+@import "/src/style/mixins.scss";
+.burger {
+  display: none;
+  flex-direction: column;
+  gap: 8px;
+
+  @include mobile {
+    display: flex;
+  }
+
+  &__line {
+    background-color: var(--color-blue);
+    height: 2px;
+    width: 39px;
+  }
+}
